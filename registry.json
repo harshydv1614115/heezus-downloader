@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "HEEZUS Archive Downloader",
+  "updated_at": "2026-12-29",
+  "extensions": [
+    {
+      "id": "heezus-downloader",
+      "name": "heezus-downloader",
+      "display_name": "HEEZUS Archive Downloader",
+      "version": "0.1.0",
+      "description": "Downloads open-access and public-domain audio files from Internet Archive (FLAC/WAV/MP3/OGG).",
+      "download_url": "https://github.com/harshydv1614115/heezus-downloader/releases/download/v0.1.0/heezus-downloader.sflx",
+      "category": "download",
+      "tags": [
+        "download",
+        "internet-archive",
+        "lossless"
+      ],
+      "updated_at": "2026-12-29",
+      "sha256": "e80fceefbe122d3c21fb05dd9ab37ef85527c06e356fabf68fb24621718db8fd"
+    }
+  ]
+}

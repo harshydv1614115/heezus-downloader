@@ -1,0 +1,40 @@
+{
+  "name": "heezus-downloader",
+  "displayName": "HEEZUS Archive Downloader",
+  "version": "0.1.0",
+  "description": "Downloads open-access and public-domain audio files from Internet Archive (FLAC/WAV/MP3/OGG).",
+  "homepage": "https://github.com/harshydv1614115/heezus-downloader",
+  "type": [
+    "download_provider"
+  ],
+  "permissions": {
+    "network": [
+      "archive.org",
+      "*.archive.org"
+    ],
+    "storage": false,
+    "file": true
+  },
+  "qualityOptions": [
+    {
+      "id": "lossless",
+      "kind": "lossless",
+      "label": "Lossless (FLAC / WAV)",
+      "description": "Downloads lossless FLAC or WAV when provided by Internet Archive."
+    },
+    {
+      "id": "high",
+      "kind": "lossy",
+      "label": "High (MP3 / M4A / OGG)",
+      "description": "Downloads compressed MP3, M4A, or OGG audio."
+    },
+    {
+      "id": "best",
+      "kind": "lossless",
+      "label": "Best Available",
+      "description": "Prefers lossless FLAC/WAV, falling back to MP3/M4A/OGG."
+    }
+  ],
+  "skipMetadataEnrichment": true,
+  "skipBuiltInFallback": false
+}
